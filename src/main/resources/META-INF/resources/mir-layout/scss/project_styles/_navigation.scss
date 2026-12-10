@@ -23,7 +23,9 @@
     font-size: 100%;
     padding: 3px 1rem;
     &:hover,
-    &:focus {
+    &:focus,
+    &.active,
+    &.show {
       color: $primary;
     }
   }
